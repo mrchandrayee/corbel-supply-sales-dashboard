@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f3f4f0"><title>Corbel Supply Co. — Sales Dashboard</title><link rel="stylesheet" href="styles.css"></head>
+<body data-theme="light">
+<div class="app-shell">
+<aside class="icon-rail">
+ <button class="rail-icon active" data-page="Dashboard" title="Dashboard">⌂</button>
+ <button class="rail-icon" data-page="Orders" title="Orders">▤<i>14</i></button>
+ <button class="rail-icon" data-page="Products" title="Products">▦</button>
+ <button class="rail-icon" data-page="Customers" title="Customers">♙</button>
+ <button class="rail-icon" data-page="Analytics" title="Analytics">◷</button>
+ <button class="rail-icon" data-page="Automations" title="Automations">✣</button>
+ <div class="rail-spacer"></div><button class="rail-icon" id="railTheme" title="Toggle theme">☾</button>
+</aside>
+<main class="main">
+<header class="topbar">
+ <div class="company"><span class="company-mark">◩</span><b>Corbel Supply Co.</b></div>
+ <nav class="nav-tabs" id="navTabs"><button class="nav-tab active" data-page="Dashboard">Dashboard</button><button class="nav-tab" data-page="Orders">Orders <i>14</i></button><button class="nav-tab" data-page="Products">Products</button><button class="nav-tab" data-page="Customers">Customers</button><button class="nav-tab" data-page="Messages">Messages <i>3</i></button><button class="nav-tab" data-page="Analytics">Analytics</button><button class="nav-tab" data-page="Automations">Automations</button></nav>
+ <div class="top-actions"><button class="bell" id="bell">♧<i></i></button><button class="avatar">MR</button></div>
+</header>
+<section id="content" class="content"></section>
+</main></div>
+<div class="modal hidden" id="modal"><div class="modal-card"><button class="close" id="close">×</button><div id="modalBody"></div></div></div>
+<div class="toast" id="toast"></div><script src="app.js"></script></body></html>
